@@ -16,7 +16,9 @@ git checkout -b main
   <link rel="stylesheet" href="index.css">
 </head>
 <body>
-  <h1>Git Branching Lab</h1>
+  h1 {
+  text-align: center;
+}
   <p>Practicing branches, merges and conflicts.</p>
   <div class="card">
     <h2>Card Title</h2>
