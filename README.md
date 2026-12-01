@@ -49,3 +49,11 @@ p {
   border: 1px solid #cccccc;
   width: 300px;
 }
+
+
+
+git add index.css
+git commit -m "branch-1: center heading styling"
+
+git checkout main
+git merge branch-1 -m "Merge branch-1 into main"
