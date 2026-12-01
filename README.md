@@ -56,3 +56,13 @@ git add index.css
 git commit -m "main: change body background to lightgreen"
 
 git merge branch-2
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: lightgreen;
+}
+
+
+git add index.css
+git commit -m "Resolve merge conflict in index.css"
