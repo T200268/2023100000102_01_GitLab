@@ -30,7 +30,7 @@ git checkout -b main
 
 body {
   font-family: Arial, sans-serif;
-  background-color: lightblue;
+  background-color: lightgreen;
 }
 
 h1 {
@@ -51,3 +51,8 @@ p {
 
 git add index.css
 git commit -m "branch-2: change body background to lightblue"
+
+git add index.css
+git commit -m "main: change body background to lightgreen"
+
+git merge branch-2
